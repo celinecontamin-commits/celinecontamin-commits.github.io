@@ -1,0 +1,7 @@
+- id: lampe-mineur
+  nom: Lampe de mineur à flamme
+  epoque: Vers 1930
+  etat: Bon état, léger dépôt de rouille
+  prix: 45 €
+  description: Lampe en laiton utilisée dans les mines du nord de la France.
+  histoire: /histoires/2026/12/la-lampe-de-mineur/
