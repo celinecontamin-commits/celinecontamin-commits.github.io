@@ -1,0 +1,18 @@
+title: Objets & Mémoires
+description: L'histoire et le contexte des objets anciens et d'occasion.
+lang: fr
+url: "https://celinecontamin-commits.github.io"
+baseurl: ""
+
+permalink: /histoires/:year/:month/:title/
+timezone: Europe/Paris
+
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
