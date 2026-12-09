@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="meta">{{ page.date | date: "%d/%m/%Y" }}{% if page.epoque %} · {{ page.epoque }}{% endif %}{% if page.origine %} · {{ page.origine }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+
+  {% if page.image %}
+  <figure>
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}">
+  </figure>
+  {% endif %}
+
+  {% if page.audio %}
+  <section class="audio">
+    <h2>Écouter l'histoire</h2>
+    <audio controls preload="none" src="{{ page.audio | relative_url }}">
+      Votre navigateur ne gère pas la lecture audio.
+    </audio>
+    {% if page.duree %}<p class="meta">Durée : {{ page.duree }}</p>{% endif %}
+  </section>
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.catalogue_id %}
+  <p class="catalogue-link"><a href="{{ '/catalogue/' | relative_url }}#{{ page.catalogue_id }}">Voir cet objet dans le catalogue →</a></p>
+  {% endif %}
+</article>
