@@ -1,4 +1,3 @@
-
 ---
 title: "Le soliflore, l’élégance d’une seule fleur"
 epoque: "XIXe – XXIe siècle"
