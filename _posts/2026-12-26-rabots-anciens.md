@@ -1,4 +1,3 @@
-
 ---
 title: "Les anciens rabots en bois"
 epoque: "XVIIIe – XXe siècle"
